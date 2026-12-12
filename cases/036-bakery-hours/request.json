@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Hand-letter a bakery notice on an upright sheet of torn brown paper held by one blue clip. Set “SOLD” over “OUT” in broad dark cocoa brush strokes. Tuck a tiny wheat ear into the white space inside the D. Pale flour dust settles along the bottom edge. Photograph the whole sheet head-on against a tiled wall.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K"
+  }
+}

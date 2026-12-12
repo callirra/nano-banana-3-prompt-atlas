@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Photograph one green pear partly hidden behind the right edge of a vertically ribbed glass partition. The exposed half is sharply detailed down to small russet freckles. The covered half repeats in soft green vertical bands. Keep the stem continuous across the boundary. Use a matte pink backdrop and broad daylight from above.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

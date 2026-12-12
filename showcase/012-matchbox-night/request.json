@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Open matchbox containing a tiny midnight swimming pool. One tiled lane, one silver ladder, reflected window light. Tabletop macro.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K"
+  }
+}

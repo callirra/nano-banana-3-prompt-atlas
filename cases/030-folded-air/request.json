@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Construct three freestanding white paper capitals spelling “AIR” on a pale lilac desk. View them from just above the tabletop. Fold back a narrow foot at the bottom of each letter. Sun from the left throws long lavender shadows to the right. Keep the circular opening of R and the triangular opening of A completely clear.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="1200" height="355" role="img" aria-labelledby="title">
+<title id="title">Callirra · Nano Banana 3 · One hundred bilingual prompt studies. A little ferry travels through the lines of a timetable.</title>
+<defs>
+  <pattern id="rules" width="40" height="13" patternUnits="userSpaceOnUse"><path d="M0 0H40" stroke="#254a4a" stroke-width="3"/></pattern>
+  <clipPath id="arch"><path d="M733 355V211a197 197 0 0 1 394 0v144Z"/></clipPath>
+</defs>
+<rect width="1200" height="355" rx="22" fill="#f9f2df"/>
+<g fill="#203e37" font-family="Arial, sans-serif">
+<text x="53" y="60" font-weight="bold" font-size="21" letter-spacing="4">CALLIRRA   /   FIELD NOTES    01</text>
+<path d="M52 82H629" stroke="#29453c" stroke-width="1"/>
+<text x="47" y="179" font-family="Georgia,serif" font-size="86" letter-spacing="-4">Nano Banana 3</text>
+<text x="50" y="250" font-family="Georgia,serif" font-size="70" font-style="italic" fill="#b44624">Prompt Atlas</text>
+<text x="53" y="312" font-size="21" letter-spacing="2">100 STUDIES    /    EN + 中文    /    1K TO 8K</text>
+</g>
+<g clip-path="url(#arch)">
+<rect x="727" y="0" width="404" height="355" fill="#e1dfc0"/>
+<circle cx="962" cy="137" r="82" fill="#ef703b"/>
+<path d="M720 170 Q786 92 878 162T1160 121V340H720" fill="#719588"/>
+<path d="M711 134 Q870 235 1000 181T1150 171V260H711" fill="#213f39"/>
+<path d="M715 208H1190V360H715Z" fill="#e1dfc0"/>
+<path d="M715 208H1190V360H715Z" fill="url(#rules)"/>
+<path d="M674 307L986 241 669 354M699 331L965 244 705 367" fill="#fff9eb"/>
+<g transform="translate(887,192)">
+<path d="M-16 32H117L88 55H4Z" fill="#b44624"/>
+<path d="M3 32V10H79L95 32" fill="#fff9eb"/>
+<path d="M14 20H78M24 10V-10H39V10" stroke="#193d37" stroke-width="8"/>
+<path d="M-11 36H110" stroke="#fe773d" stroke-width="6"/>
+</g></g></svg>

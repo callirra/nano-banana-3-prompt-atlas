@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A close view of a mechanical destination blind behind slightly dusty glass. Center “夜行” in tall cream strokes on dark green woven cloth. Beneath it place “NIGHT TRAIN” in condensed capitals with wide tracking. Let only blank fabric from the next stop show along the lower roller. Frame with brushed aluminum and two worn brass screws.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K"
+  }
+}

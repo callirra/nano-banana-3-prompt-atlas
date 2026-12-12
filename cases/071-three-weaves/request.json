@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Create a textile study sheet with three equal square swatches of the same blue and cream yarn. Show a simple over-under checker weave, a diagonal twill, then broad basket blocks. Magnify the crossings so the strands visibly pass over one another. Under the swatches print “PLAIN”, “TWILL” and “BASKET” in that order.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

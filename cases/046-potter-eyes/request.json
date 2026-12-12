@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make an environmental portrait of a middle-aged potter seen through gaps in a drying rack. Two out-of-focus bowls frame her eyes and chalky blue apron. Side light from a high window reveals clay dust along her cheek and the rough edge of one unfinished pot. Keep pores and smile lines visible. Quiet earth tones.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K"
+  }
+}

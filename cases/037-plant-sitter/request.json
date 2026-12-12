@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Draw two facing apartment windows in a narrow blue courtyard at dusk. From the left, an elderly neighbor uses a long spouted watering can to reach a thirsty basil plant on the opposite sill. A hand-drawn sun offered in thanks is taped inside the empty room. Light just these two windows in amber. No dialogue.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K"
+  }
+}

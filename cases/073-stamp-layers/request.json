@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Build a four-cell printmaking diagram on cream stock. Top left, show a yellow pear silhouette. Top right, a blue leaf and stem. Bottom left, a small field of dark freckles. Bottom right, combine those exact layers into one pear. Repeat tiny registration crosses at every cell corner. Give each ink a slightly grainy edge.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K"
+  }
+}

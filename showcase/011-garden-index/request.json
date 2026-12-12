@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Photograph nine empty seed packets in a neat grid. A real sprout breaks through only the centre packet and leans left.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K"
+  }
+}

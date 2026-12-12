@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Paint a breakfast stall window from the street at dawn. Across fogged glass, a finger has traced the clear characters “早安” in one confident line. Each stroke reveals warm bamboo steamers inside. Beads of condensation gather at the lower ends. Keep the stall in soft focus so the writing on the glass is the sharpest plane.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K"
+  }
+}

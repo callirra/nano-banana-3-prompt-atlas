@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Paint a still life of three open celadon jars on a weathered shelf. A ribbon of fog spills from the first, a small summer cloud rains into the second, and a shaft of sunset lights the inside of the third. Build the glazes from translucent watercolor washes and reserve narrow white paper highlights on the rims.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K"
+  }
+}

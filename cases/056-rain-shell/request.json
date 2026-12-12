@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make a tight outdoor apparel detail shot. An orange rain shell fills the frame from shoulder to waist. Round beads of water cling to the outer fabric. A half-open diagonal pocket reveals a patch of dry charcoal lining. Run a narrow strip of reflected sky along the dark zipper teeth and put the sharpest focus on the pull tab.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

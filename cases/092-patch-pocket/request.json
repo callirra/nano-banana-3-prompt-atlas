@@ -1,0 +1,12 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "On image 1 of a denim shirt, embroider a small ivory swallow on the upper corner of the chest pocket. Follow the denim’s folds and show short satin stitches changing direction across the wings. Keep the motif completely inside the pocket seam. Preserve the wearer’s face, pose, shirt wash, background and original framing.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1"
+    ]
+  }
+}

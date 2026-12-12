@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A top-down quilt map of a summer storm. Blue running stitches draw the rain, a single brass button marks the eye.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K"
+  }
+}

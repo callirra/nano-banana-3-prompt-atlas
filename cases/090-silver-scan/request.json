@@ -1,0 +1,12 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Work from image 1, a scanned monochrome family print with a diagonal crease. Repair only the crease and isolated dust specks using neighboring tones. Keep the paper border, grain, facial proportions, clothing textures and original softness. Where a detail is completely missing, leave a quiet tonal patch. Do not invent eyes, buttons or jewelry.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1"
+    ]
+  }
+}

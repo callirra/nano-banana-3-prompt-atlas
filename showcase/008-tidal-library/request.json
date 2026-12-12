@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A single floating bookshelf spans a foggy tidal flat. Each book casts the reflection of a different pier. Eye-level panoramic photograph.",
+  "parameters": {
+    "aspect_ratio": "21:9",
+    "resolution": "1K"
+  }
+}

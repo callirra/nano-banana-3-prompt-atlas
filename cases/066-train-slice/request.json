@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Frame a commuter train broadside as a single horizontal band. Most of the metal siding is in deep station shadow. A narrow gap in the roof admits a shaft of sun onto exactly one window near the left third. Through it, a reader in a yellow scarf turns a page. Keep the platform and roof as thin dark borders.",
+  "parameters": {
+    "aspect_ratio": "21:9",
+    "resolution": "1K"
+  }
+}

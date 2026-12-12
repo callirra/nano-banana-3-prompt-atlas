@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A flock of ink commas lifts off an open dictionary and turns into swifts at the top edge. Two-colour risograph, chalk and navy.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

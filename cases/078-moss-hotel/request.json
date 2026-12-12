@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make a felt diorama of a tiny inn built into the sawn end of a mossy log. The growth rings curve around a single amber doorway. Three small beetles wait outside with seed husk suitcases. Light the scene like early morning, picking out loose wool fibers along the roof and a few dew beads made from glass.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "One vermilion ferry cuts a white wake across the indigo rules of a printed timetable. Cream paper. Set “LAST FERRY” once, high on the page.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

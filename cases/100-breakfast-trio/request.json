@@ -1,0 +1,14 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Build a single breakfast photograph on the empty table in image 1. Place the striped bowl from image 2 just left of center and the handled glass from image 3 on its right. Keep both objects’ rim profiles and patterns intact. Make the bowl twice the glass diameter. Use only the window light from image 1 for reflections and contact shadows.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1",
+      "REPLACE_WITH_OWNED_URL_2",
+      "REPLACE_WITH_OWNED_URL_3"
+    ]
+  }
+}

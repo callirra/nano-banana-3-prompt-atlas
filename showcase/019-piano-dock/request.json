@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A jetty of alternating piano keys reaches into blue dusk. At the lowest note a little boat waits, tied by one red string.",
+  "parameters": {
+    "aspect_ratio": "21:9",
+    "resolution": "1K"
+  }
+}

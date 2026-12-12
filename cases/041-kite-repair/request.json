@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make a vertical picture-book spread in colored pencil. At the very bottom, a tailor on a rooftop feeds bright orange thread through a hand crank. Follow that thread upward into a deep blue sky where it stitches a long tear between two clouds. A patched orange kite waits beside the tailor. Keep the journey of the thread unbroken.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

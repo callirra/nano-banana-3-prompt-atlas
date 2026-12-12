@@ -1,0 +1,13 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Use image 1 as a floor plan with a marked camera arrow. Follow the arrow for the viewpoint and preserve door positions, window count and furniture arrangement. Use image 2 for oak and linen finishes only. Render a daylight interior with straight verticals, soft shadows and the same clear walking path shown on the plan. Omit the arrow and labels.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1",
+      "REPLACE_WITH_OWNED_URL_2"
+    ]
+  }
+}

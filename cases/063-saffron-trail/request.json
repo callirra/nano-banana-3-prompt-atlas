@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "From a high ridge, draw a snow-covered road making three broad hairpin bends down a dark pine slope. Put a tiny saffron bus just past the second bend. Let the lower entrance and the upper exit of the road run off opposite sides of the page. Flatten the shadows into quiet blue shapes.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

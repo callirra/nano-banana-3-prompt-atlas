@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A macro photograph of two miniature runners chasing a single sugar crystal down the spiral of a cinnamon roll. Raking morning light.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

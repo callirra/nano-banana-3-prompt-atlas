@@ -1,0 +1,13 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Treat image 1 as the base photograph of a plain amber jar. Image 2 is the flat label artwork. Wrap that artwork once around the jar’s middle, centered between shoulder and base. Preserve all letterforms, spacing, border thickness and colors from image 2. Compress the artwork gently toward the sides and let the glass highlight stop at the paper edge.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1",
+      "REPLACE_WITH_OWNED_URL_2"
+    ]
+  }
+}

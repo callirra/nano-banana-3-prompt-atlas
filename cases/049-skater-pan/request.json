@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Pan alongside an adult roller skater passing a summer fair at twilight. Keep the face and striped collar crisp. Let the turning wheels blur into arcs and the illuminated stalls smear horizontally in the opposite direction of travel. Crop just ahead of the trailing heel and reserve a third of the frame in front of the skater.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

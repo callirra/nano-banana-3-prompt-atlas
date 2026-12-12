@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A porcelain pocket radio with a dandelion antenna. Five seeds float away in a curved sound wave. Soft sage paper backdrop.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K"
+  }
+}

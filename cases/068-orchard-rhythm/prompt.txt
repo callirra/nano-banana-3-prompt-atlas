@@ -1,0 +1,1 @@
+Design an aerial orchard print with evenly spaced dark circular tree crowns on dusty rose soil. Omit one tree near the lower left. Lay a bright white harvesting ladder diagonally across that vacant spot. Continue the planting grid beyond all four edges. Give each tree a short shadow in the same direction.

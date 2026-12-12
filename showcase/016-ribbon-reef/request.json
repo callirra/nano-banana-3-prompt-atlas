@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "An underwater coral reef made entirely of tailor’s measuring tape. Sunbeams ripple across brass ends, one silver fish for scale.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K"
+  }
+}

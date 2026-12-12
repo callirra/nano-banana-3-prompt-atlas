@@ -1,0 +1,13 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Use image 1, my original creature sketch, for the silhouette, limb count and tilted head. Use image 2 only for the speckled terracotta surface. Sculpt the creature as a palm-sized maquette photographed from the same angle as the drawing. Preserve the asymmetric ears and the space between its feet. Leave thumb marks in the clay and a soft shadow underneath.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1",
+      "REPLACE_WITH_OWNED_URL_2"
+    ]
+  }
+}

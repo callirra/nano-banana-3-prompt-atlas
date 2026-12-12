@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Photograph a short outdoor pool from water level at blue hour. A single lane rope runs from the lower left to an adult swimmer resting at the far wall. The nearest floats are soft red disks. Focus on droplets hanging from the swimmer’s goggles. A lit changing-room window sends a thin copper reflection across the still surface.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K"
+  }
+}

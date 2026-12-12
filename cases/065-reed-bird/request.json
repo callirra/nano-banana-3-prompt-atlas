@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make a tall ink wash of a reed bed. Leave the paper completely untouched in the narrow shape of a heron’s neck and head near the upper right. Dark vertical reeds define its outline. Add just a saffron eye and a fine pointed beak. Let the lower stems dissolve into watery gray reflections.",
+  "parameters": {
+    "aspect_ratio": "9:16",
+    "resolution": "1K"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Start with image 1 of a wooden chair with a fabric seat. Reupholster only the padded seat in moss green velvet. Preserve its existing thickness, dents, seam path and the outline where cloth meets wood. Let the nap turn slightly lighter across the front roll. Keep the wooden back, floor, wall and camera position unchanged.",
+  "parameters": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1"
+    ]
+  }
+}

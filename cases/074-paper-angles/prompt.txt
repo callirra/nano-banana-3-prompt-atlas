@@ -1,0 +1,1 @@
+Create a side-by-side lighting study of the same white paper cube on a gray floor. At left a high lamp creates a short shadow. At right a low lamp on the same side creates a long shadow. Draw each lamp and one fine ray grazing the top corner of the cube. Keep floor lines and cube sizes identical.

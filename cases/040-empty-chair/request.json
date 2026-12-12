@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Stage a kitchen photograph just after three adults have finished dinner. Push their bowls inward and leave a fourth place untouched beside an empty chair. Through the rain-streaked window, the blurred figure of a late guest raises a small bunch of daisies. Focus on the steam above the fourth bowl. Warm practical light.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K"
+  }
+}

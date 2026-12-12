@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A knifed orange peel unravels vertically into the brass bell of a tiny trumpet. Matte sky-blue ground, one long soft shadow.",
+  "parameters": {
+    "aspect_ratio": "9:16",
+    "resolution": "1K"
+  }
+}

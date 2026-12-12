@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Illustrate an accordion map opened into four panels in shallow perspective. A cobalt coastal path crosses every fold, linking a lighthouse, a pier, a cove and a windmill in sequence. Let alternating panels catch light and shade. Keep the sea on the near side of the route throughout. No legend or text.",
+  "parameters": {
+    "aspect_ratio": "21:9",
+    "resolution": "1K"
+  }
+}

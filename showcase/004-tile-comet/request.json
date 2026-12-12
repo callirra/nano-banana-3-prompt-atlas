@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "In an empty tiled subway, a comet made of loose mosaic squares peels away from the wall. The remaining grout traces its tail.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "1K"
+  }
+}

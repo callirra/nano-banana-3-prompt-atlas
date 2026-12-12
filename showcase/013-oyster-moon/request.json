@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Overhead still life of a chipped oyster shell holding a tiny crescent moon in seawater. Cold silver, a single warm glint.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K"
+  }
+}

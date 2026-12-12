@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Cut an unlit paper lantern from a solid charcoal square. Make the empty space glow by tinting only the cut edge gold.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K"
+  }
+}

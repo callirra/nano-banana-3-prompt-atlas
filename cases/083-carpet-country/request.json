@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Design a woven rug seen flat from above. A blue river runs from the top fringe to the bottom fringe through geometric fields of saffron and rust. Small stepped houses gather near a bridge at the center. Render every diagonal as a staircase of individual knots. Leave one loose blue yarn tail emerging from the river mouth.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K"
+  }
+}

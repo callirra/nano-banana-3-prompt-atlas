@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Build a forced-perspective photograph from a library table by a window. Two upright books at the left and right edges line up with distant buildings outside. The thin gap between the spines becomes a real street receding to a vanishing point. Keep paper fibers and faraway balconies equally sharp. No readable titles.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}

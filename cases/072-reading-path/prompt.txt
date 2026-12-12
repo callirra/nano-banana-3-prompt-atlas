@@ -1,0 +1,1 @@
+Draw a fictional reading itinerary like a transit map. One uninterrupted green line travels from a coffee cup to a train seat, then a park bench and finally a bedside lamp. Mark each stop with an open circle. Set the times “08”, “09”, “13” and “22” directly underneath in order. Keep all bends at forty-five degrees.

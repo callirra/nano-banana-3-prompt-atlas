@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Art-direct a tiny quarry carved entirely from pale sage soap. Step the cut faces down toward a pristine oval bar in the foreground. Leave thin curled shavings along the ledges and just one stamped leaf on the hero bar. Use raking light across the matte surface to reveal tool marks and a clean pale green sweep behind it.",
+  "parameters": {
+    "aspect_ratio": "4:3",
+    "resolution": "1K"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Use image 1 of noodle soup in a dark setting. Add two faint wisps of rising steam just behind the rear rim of the bowl. Let them drift toward the existing light and disappear before reaching the top edge. Keep broth reflections, noodle shapes, garnish, chopsticks and bowl decoration unchanged. Avoid a broad haze over the food.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1"
+    ]
+  }
+}

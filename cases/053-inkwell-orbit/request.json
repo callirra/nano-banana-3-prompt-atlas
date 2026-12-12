@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "Make a studio hero image of a small square bottle of midnight blue fountain pen ink. Set it on a flat white ceramic disk with one nearly complete ring of wet ink around it. A nib rests at the open end of the ring. Keep the bottle’s front face parallel to camera and the silver cap free of blown highlights.",
+  "parameters": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K"
+  }
+}

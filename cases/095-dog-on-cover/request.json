@@ -1,0 +1,14 @@
+{
+  "model": "nano-banana-3",
+  "operation": "i2i",
+  "prompt": "Use image 1 for the dog’s full seated pose, image 2 for a close view of its muzzle and ear markings, and image 3 only for the colored-pencil texture. Draw this dog once against a pale butter background. Preserve its uneven ear heights, paw colors and exact blaze shape. Leave the top quarter free for a book title.",
+  "parameters": {
+    "aspect_ratio": "2:3",
+    "resolution": "1K",
+    "image_urls": [
+      "REPLACE_WITH_OWNED_URL_1",
+      "REPLACE_WITH_OWNED_URL_2",
+      "REPLACE_WITH_OWNED_URL_3"
+    ]
+  }
+}

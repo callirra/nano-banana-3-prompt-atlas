@@ -1,0 +1,9 @@
+{
+  "model": "nano-banana-3",
+  "operation": "t2i",
+  "prompt": "A silent comic strip in three equal panels, read left to right. A gray cat fishes one red sock out of a laundry basket. The cat carries it along a hallway. In the last panel the sock joins a neat collection of identical red socks under a sofa. Use dry pencil, cream paper and red as the only accent.",
+  "parameters": {
+    "aspect_ratio": "3:2",
+    "resolution": "1K"
+  }
+}
